@@ -8,7 +8,7 @@ def main():
     print(sorted)
 
 
-def is_empty_or_only_has_one_element(collection: list[Real]) -> bool:
+def is_empty_or_has_one_element(collection: list[Real]) -> bool:
     return len(collection) <= 1
 
 
@@ -26,7 +26,7 @@ def merge(left: list[Real], right: list[Real]) -> list[Real]:
 
 
 def mergesort(collection: list[Real]) -> list[Real]:
-    if is_empty_or_only_has_one_element(collection):
+    if is_empty_or_has_one_element(collection):
         return collection
     middle = len(collection) // 2
     left = mergesort(collection[0:middle])
