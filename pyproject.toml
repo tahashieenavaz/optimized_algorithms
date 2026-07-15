@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0", "setuptools-scm>=8.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "optimized-algorithms"
+dynamic = ["version"] 
+
+description = "Optimized and minimal implementations of famous algorithms."
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    { name = "Taha Shieenavaz", email = "tahashieenavaz@gmail.com" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+]
+[tool.setuptools_scm]
