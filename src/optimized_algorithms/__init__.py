@@ -1,3 +1,4 @@
 from .quicksort import quicksort
 from .mergesort import mergesort
 from .heapsort import heapsort
+from .pairwise_offset import pairwise_offset
